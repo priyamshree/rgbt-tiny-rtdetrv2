@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+.venv/
+output/
+*.pth
+*.pt
+*.onnx
